@@ -1,0 +1,69 @@
+table 'zoop_megastore clientes'
+	lineageTag: aa1f9060-0d01-40d4-afdf-bc44f0423553
+
+	column id_cliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 4eca81d9-66d2-4a56-9816-51ce9d737f87
+		summarizeBy: none
+		sourceColumn: id_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column nome_cliente
+		dataType: string
+		lineageTag: 5b0bc2af-8ecb-4bf3-bd31-bdaaca0217c4
+		summarizeBy: none
+		sourceColumn: nome_cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: ec2a9cac-952f-481f-91fd-a66cbb94f381
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: d94ec97b-ecc0-4603-874f-0831e1324095
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column plano_assinatura
+		dataType: string
+		lineageTag: f0e8f233-1265-4aa6-a868-366f9016ee1f
+		summarizeBy: none
+		sourceColumn: plano_assinatura
+
+		annotation SummarizationSetBy = Automatic
+
+	column EstadoPais
+		dataType: string
+		lineageTag: 89cb2c33-ebb2-46bd-9ae3-d5365d5c99c3
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: EstadoPais
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'zoop_megastore clientes' = m
+		mode: import
+		source =
+				let
+				    Fonte = MySQL.Database("localhost", "zoop_megastore", [ReturnSingleDatabase=true]),
+				    zoop_megastore_clientes = Fonte{[Schema="zoop_megastore",Item="clientes"]}[Data],
+				    #"Literal inserido" = Table.AddColumn(zoop_megastore_clientes, "EstadoPais", each "Brasil", type text),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Literal inserido","SC","Santa Catarina",Replacer.ReplaceText,{"estado"})
+				in
+				    #"Valor Substituído"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

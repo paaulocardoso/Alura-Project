@@ -1,0 +1,9 @@
+relationship AutoDetected_c36cf574-5ca1-423f-9fcf-b5c6e06ad0e9
+	fromColumn: 'zoop_megastore vendas'.id_cliente
+	toColumn: 'zoop_megastore clientes'.id_cliente
+
+relationship df2ce1d0-fcdb-4723-afaf-adc036cb27ae
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'zoop_megastore vendas'.data_venda
+	toColumn: LocalDateTable_71343698-38e1-4c76-865e-cd12a35a44c9.Date
+

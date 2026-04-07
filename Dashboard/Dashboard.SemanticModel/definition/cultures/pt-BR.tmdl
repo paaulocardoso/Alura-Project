@@ -1,0 +1,2203 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "zoop_megastore_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore clientes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zoop_megastore cliente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente.id_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore clientes",
+			          "ConceptualProperty": "id_cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_cliente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente.nome_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore clientes",
+			          "ConceptualProperty": "nome_cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nome_cliente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente.email": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore clientes",
+			          "ConceptualProperty": "email"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "email": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "correspondence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "message": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "communication": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente.estado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore clientes",
+			          "ConceptualProperty": "estado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "state or province": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "zoop_megastore_cliente.plano_assinatura": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore clientes",
+			          "ConceptualProperty": "plano_assinatura"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "plano assinatura": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "plano_assinatura": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente.estado_pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore clientes",
+			          "ConceptualProperty": "EstadoPais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estado pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "EstadoPais": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "country": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "zoop_megastore_venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "zoop_megastore venda": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.id_venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "id_venda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id venda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_venda": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "venda": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.data_venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "data_venda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data venda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data_venda": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "venda": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "information venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record venda": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "zoop_megastore_venda.data_venda.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "VariationSource": "data_venda",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.data_venda.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "VariationSource": "data_venda",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data venda ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information venda ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact venda ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info venda ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic venda ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document venda ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure venda ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record venda ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.data_venda.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "VariationSource": "data_venda",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data venda trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information venda trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact venda trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info venda trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic venda trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document venda trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure venda trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record venda trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.data_venda.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "VariationSource": "data_venda",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data venda mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information venda mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact venda mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info venda mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic venda mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document venda mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure venda mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record venda mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.data_venda.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "VariationSource": "data_venda",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data venda dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information venda dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact venda dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info venda dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic venda dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document venda dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure venda dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record venda dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.id_cliente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "id_cliente"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id cliente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_cliente": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential cliente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.id_produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "id_produto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id produto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_produto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential produto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "produto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "produto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.categoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "categoria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "categoria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.valor_venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "valor_venda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor venda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor_venda": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "venda": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.quantidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "quantidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.faturamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "faturamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "faturamento": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.faturamento_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "Faturamento_Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "faturamento total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Faturamento_Total": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "faturamento aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "faturamento overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda.media_faturamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "zoop_megastore vendas",
+			          "ConceptualProperty": "Media Faturamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "media faturamento": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "zoop_megastore_venda_data_venda_mê_has_zoop_megastore_venda_data_venda_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda.mê": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.mê"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.dia": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.mê"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.dia"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_data_venda_trimestre_has_zoop_megastore_venda_data_venda_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda.trimestre": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.trimestre"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.mê": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.trimestre"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.mê"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_data_venda_ano_has_zoop_megastore_venda_data_venda_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda.ano": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.ano"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.trimestre": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.ano"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.trimestre"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_data_venda_hierarquia_de_data_has_zoop_megastore_venda_data_venda_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.dia": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_data_venda_hierarquia_de_data_has_zoop_megastore_venda_data_venda_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.mê": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_data_venda_hierarquia_de_data_has_zoop_megastore_venda_data_venda_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.trimestre": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_data_venda_hierarquia_de_data_has_zoop_megastore_venda_data_venda_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.ano": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_data_venda_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda.data_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda.data_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_venda_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_zoop_megastore_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_zoop_megastore_clientes"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_have_zoop_megastore_venda"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_media_faturamento": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.media_faturamento": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.media_faturamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.media_faturamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_media_faturamento"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_faturamento_total": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.faturamento_total": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.faturamento_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.faturamento_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_faturamento_total"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_faturamento": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.faturamento": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.faturamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.faturamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_faturamentos"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_quantidade": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.quantidade": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.quantidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.quantidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_quantidades"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_valor_venda": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.valor_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.valor_venda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.valor_venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_valor_venda"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_categoria": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.categoria": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.categoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.categoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_categorias"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_produto": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.produto": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.produto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.produto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_produtos"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_id_produto": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.id_produto": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.id_produto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.id_produto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_id_produtos"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_data_venda": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.data_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.data_venda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.data_venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_data_venda"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_venda_has_id_venda": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda"
+			          }
+			        },
+			        "zoop_megastore_venda.id_venda": {
+			          "Target": {
+			            "Entity": "zoop_megastore_venda.id_venda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_venda"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_venda.id_venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_venda_have_id_venda"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_has_estado_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.estado_pais": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.estado_pais"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.estado_pais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_have_estado_paises"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_has_plano_assinatura": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.plano_assinatura": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.plano_assinatura"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.plano_assinatura"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_have_plano_assinaturas"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_has_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.estado": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.estado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_have_estado"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_has_email": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.email": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.email"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.email"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_have_emails"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_has_nome_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.nome_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.nome_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.nome_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_have_nome_clientes"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_has_id_cliente": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.id_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.id_cliente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.id_cliente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_have_id_clientes"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_in_estado_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.estado_pais": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.estado_pais"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "zoop_megastore_cliente.estado_pais"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.estado_pais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_are_in_estado_paises"
+			        }
+			      ]
+			    },
+			    "zoop_megastore_cliente_in_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "zoop_megastore clientes"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "zoop_megastore_cliente": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente"
+			          }
+			        },
+			        "zoop_megastore_cliente.estado": {
+			          "Target": {
+			            "Entity": "zoop_megastore_cliente.estado"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "zoop_megastore_cliente.estado"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "zoop_megastore_cliente"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "zoop_megastore_cliente.estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "zoop_megastore_clientes_are_in_estado"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

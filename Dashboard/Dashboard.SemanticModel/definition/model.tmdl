@@ -1,0 +1,21 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["zoop_megastore clientes","zoop_megastore vendas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'zoop_megastore clientes'
+ref table 'zoop_megastore vendas'
+ref table DateTableTemplate_1e2ae6a1-a7b2-47ae-9b55-e119b7676381
+ref table LocalDateTable_71343698-38e1-4c76-865e-cd12a35a44c9
+
+ref cultureInfo pt-BR
+

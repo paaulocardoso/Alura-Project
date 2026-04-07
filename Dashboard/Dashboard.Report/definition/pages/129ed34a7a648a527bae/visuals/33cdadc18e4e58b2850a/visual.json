@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "33cdadc18e4e58b2850a",
+  "position": {
+    "x": 1102.0060790273558,
+    "y": 27.23404255319149,
+    "z": 4000,
+    "height": 332.64437689969606,
+    "width": 177.99392097264439,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "zoop_megastore clientes"
+                    }
+                  },
+                  "Property": "estado"
+                }
+              },
+              "queryRef": "zoop_megastore clientes.estado",
+              "nativeQueryRef": "estado",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
